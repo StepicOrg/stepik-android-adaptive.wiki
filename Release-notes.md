@@ -1,3 +1,11 @@
+## Release 1.3
+
+- UI improvments
+- Improved card swipes
+- Daily rewards
+- Add mechanics that allows users to restore their streak after wrong answer
+- Add daily notification to reming users to study
+
 ## Release 1.2
 
 - Improved cards loading
