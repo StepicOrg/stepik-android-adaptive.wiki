@@ -1,3 +1,9 @@
+## Release 1.4
+
+- Achievements
+- Leaderboards
+- New courses
+
 ## Release 1.3
 
 - UI improvments
