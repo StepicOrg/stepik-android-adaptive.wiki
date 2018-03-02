@@ -1,3 +1,12 @@
+## Release 1.5
+
+- Add questions pack for TOEFL flavor
+- Add an ability to purchase error coupons
+- Replace streak restore dialog with the smaller widget
+- New icons for coupons
+- New splash screen for TOEFL flavor
+- Fix crash after swiping popped card
+
 ## Release 1.4
 
 - Achievements
