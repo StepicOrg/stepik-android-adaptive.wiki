@@ -1,3 +1,11 @@
+## Release 1.6
+
+- add words bookmarks for TOEFL flavor
+- add support for remote push notifications
+- add Firebase Remote Config
+- A/B test for questions pack specific icon with the badge
+- A/B test for questions pack dialog instead of tooltip
+
 ## Release 1.5
 
 - Add questions pack for TOEFL flavor
