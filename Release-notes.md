@@ -1,3 +1,10 @@
+## Release 1.7
+
+- add conditional questions packs
+- add Proguard (reduce apk size by 30%, get rid of multidex)
+- add dependency injection
+- rename TOEFL app to English Vocabulary
+
 ## Release 1.6
 
 - add words bookmarks for TOEFL flavor
