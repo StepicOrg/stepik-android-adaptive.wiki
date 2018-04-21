@@ -1,3 +1,13 @@
+## Release 1.8
+
+- add course 8290
+- add support for number and string quiz
+- add new exp formula
+- add purchases and exp synchronization
+- add authorization / registration
+- reveal real names in leaderboards
+- fix old recommendation after course switch
+
 ## Release 1.7
 
 - add conditional questions packs
