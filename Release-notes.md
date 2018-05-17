@@ -1,3 +1,6 @@
+## Release 1.10
+- revert app name & graphics back to the TOEFL
+
 ## Release 1.9
 - fix crash on orientation change on the registration screen during active progress dialog
 
