@@ -1,3 +1,7 @@
+## Release 1.11
+- update assets for PDD course
+- add notification channel for Android 8+
+
 ## Release 1.10
 - revert app name & graphics back to the TOEFL
 
