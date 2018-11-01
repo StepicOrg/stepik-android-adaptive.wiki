@@ -1,3 +1,6 @@
+## Release 1.12
+- add Amplitude analytics
+
 ## Release 1.11
 - update assets for PDD course
 - add notification channel for Android 8+
