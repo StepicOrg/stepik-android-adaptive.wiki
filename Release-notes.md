@@ -1,3 +1,6 @@
+## Release 1.13
+- add Questions pack discount A/B test 
+
 ## Release 1.12
 - add Amplitude analytics
 
