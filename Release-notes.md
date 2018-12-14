@@ -1,3 +1,6 @@
+## Release 1.15
+- update Facebook SDK
+
 ## Release 1.14
 - remove ab test with questions packs discounts
 - add Branch SDK
